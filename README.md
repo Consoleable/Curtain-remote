@@ -1,7 +1,7 @@
 # Curtain Remote
 
 A one-page Web Bluetooth remote for a 20×20 Surplife LED curtain (Zengge BLE controller, `IOTBT…`).
-Open **https://consoleable.github.io/curtain-remote/** in Chrome on Android, stand within ~30 ft of the curtain,
+Open **https://consoleable.github.io/Curtain-remote/** in Chrome on Android, stand within ~30 ft of the curtain,
 close the Surplife app, and tap **Connect to curtain**.
 
 - Quick controls: power, solid colours, speed and brightness.
